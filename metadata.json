@@ -1,0 +1,8 @@
+{
+  "name": " APK AI Editor",
+  "description": "An advanced APK file editor, analyzer, and visual flowchart generator powered by AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
