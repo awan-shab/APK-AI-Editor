@@ -385,4 +385,5 @@
     <string name="apk_copied_to_clipboard">کلپ بورڈ پر کاپی ہو گیا</string>
     <string name="apk_archive_entries_title">APK آرکائیو کی فائلیں</string>
     <string name="apk_archive_empty">اس فائل میں پڑھنے کے قابل ZIP اندراجات موجود نہیں ہیں۔</string>
+    <string name="auto_align">آٹو الائن</string>
 </resources>

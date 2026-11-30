@@ -205,9 +205,6 @@ class FileManagerViewModel(application: Application) : AndroidViewModel(applicat
 
     init {
         viewModelScope.launch {
-            withContext(Dispatchers.IO) {
-                createSampleFiles(internalStorage)
-            }
             val initialItems = withContext(Dispatchers.IO) { listFiles(rootDir) }
             if (_leftPanel.value.currentDir == rootDir) {
                 _leftPanel.value = _leftPanel.value.copy(files = initialItems)

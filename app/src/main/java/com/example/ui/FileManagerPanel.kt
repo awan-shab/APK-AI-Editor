@@ -20,6 +20,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.example.R
 import com.example.model.FileItem
+import com.example.util.ApkParser
 import com.example.viewmodel.FileManagerViewModel
 import com.example.viewmodel.PanelId
 import java.io.File
@@ -460,7 +461,7 @@ fun FileItemRow(
                     overflow = TextOverflow.Ellipsis
                 )
                 Text(
-                    text = if (item.isDirectory) appString(R.string.folder_label) else appStringFormat(R.string.bytes_size_fmt, item.size),
+                    text = if (item.isDirectory) appString(R.string.folder_label) else ApkParser.formatBytes(item.size),
                     style = MaterialTheme.typography.labelSmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )

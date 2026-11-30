@@ -150,6 +150,18 @@ fun FlowchartView(
                             modifier = Modifier.size(20.dp)
                         )
                     }
+                    IconButton(
+                        onClick = resetView,
+                        modifier = Modifier
+                            .defaultMinSize(minWidth = 48.dp, minHeight = 48.dp)
+                            .testTag("header_auto_align_button")
+                    ) {
+                        Icon(
+                            Icons.Default.GridView,
+                            contentDescription = appString(R.string.auto_align, appLanguage),
+                            modifier = Modifier.size(20.dp)
+                        )
+                    }
                 }
             }
         }

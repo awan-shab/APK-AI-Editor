@@ -385,4 +385,5 @@
     <string name="apk_copied_to_clipboard">Copied to clipboard</string>
     <string name="apk_archive_entries_title">APK Archive Contents</string>
     <string name="apk_archive_empty">No readable ZIP entries found in this file.</string>
+    <string name="auto_align">Auto Align</string>
 </resources>
