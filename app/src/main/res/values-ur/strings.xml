@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">اوان ایڈیٹر</string>
+    <string name="flowchart">فلو چارٹ</string>
+    <string name="apk_info">اے پی کے معلومات</string>
+    <string name="file_manager">فائل مینیجر</string>
+    <string name="dual_panel_on">ڈوئل پینل: آن</string>
+    <string name="dual_panel_off">ڈوئل پینل: آف</string>
+    <string name="settings">ترتیبات</string>
+    <string name="menu">مینو</string>
+
+    <!-- Drawer Items -->
+    <string name="local_storage">مقامی اسٹوریج</string>
+    <string name="root_directory">روٹ ڈائریکٹری ( / )</string>
+    <string name="storage_directory">اسٹوریج ڈائریکٹری</string>
+    <string name="sd_card">ایس ڈی کارڈ</string>
+    <string name="tools">ٹولز</string>
+    <string name="plugin_manager">پلگ ان مینیجر</string>
+    <string name="remote_management">ریموٹ مینیجمنٹ</string>
+    <string name="color_picker">اسکرین کلر پکر</string>
+    <string name="extract_apk">اے پی کے ایکسٹریکٹ</string>
+    <string name="text_editor">ٹیکسٹ ایڈیٹر</string>
+    <string name="terminal_simulator">ٹرمنل سمیلیٹر</string>
+    <string name="activity_record">سرگرمی کا ریکارڈ</string>
+    <string name="smali_instructions">سمالی ہدایات</string>
+    <string name="grant_all_files">تمام فائلوں تک رسائی دیں</string>
+
+    <!-- File Manager & Panel -->
+    <string name="folders">فولڈرز</string>
+    <string name="files">فائلیں</string>
+    <string name="folder_label">فولڈر</string>
+    <string name="bytes_size_fmt">%1$d بائٹس</string>
+    <string name="more_options">مزید</string>
+    <string name="search">تلاش</string>
+    <string name="search_hint">فائلیں تلاش کریں...</string>
+    <string name="new_folder">نیا فولڈر</string>
+    <string name="create_folder_title">نیا فولڈر بنائیں</string>
+    <string name="folder_name_hint">فولڈر کا نام درج کریں</string>
+    <string name="create">بنائیں</string>
+    <string name="cancel">منسوخ کریں</string>
+    <string name="rename">نام تبدیل کریں</string>
+    <string name="rename_file_title">نام تبدیل کریں</string>
+    <string name="new_name_hint">نیا نام درج کریں</string>
+    <string name="copy">کاپی کریں</string>
+    <string name="move">منتقل کریں</string>
+    <string name="delete">حذف کریں</string>
+    <string name="select_all">سب منتخب کریں</string>
+    <string name="clear">صاف کریں</string>
+    <string name="selected">منتخب شدہ</string>
+    <string name="up">اوپر</string>
+    <string name="home">ہوم</string>
+    <string name="empty_folder">خالی فولڈر</string>
+    <string name="open">کھولیں</string>
+    <string name="file_info">فائل کی معلومات</string>
+    <string name="save_changes">تبدیلیاں محفوظ کریں</string>
+    <string name="close">بند کریں</string>
+    <string name="open_flowchart">فلو چارٹ کھولیں</string>
+
+    <!-- File Information -->
+    <string name="file_information">فائل کی معلومات</string>
+    <string name="info_name">نام</string>
+    <string name="info_path">راستہ (Path)</string>
+    <string name="info_type">قسم</string>
+    <string name="info_size">سائز</string>
+    <string name="info_last_modified">آخری ترمیم</string>
+    <string name="info_readable">پڑھنے کے قابل</string>
+    <string name="info_writable">لکھنے کے قابل</string>
+    <string name="directory_folder">ڈائریکٹری / فولڈر</string>
+    <string name="file_extension_fmt">فائل (%1$s)</string>
+    <string name="items_count_fmt">%1$d آئٹمز</string>
+    <string name="yes">ہاں</string>
+    <string name="no">نہیں</string>
+    <string name="ok">ٹھیک ہے</string>
+
+    <!-- File Preview -->
+    <string name="edit">ترمیم کریں</string>
+    <string name="apk_package_details">APK پیکیج کی تفصیلات</string>
+    <string name="preview_file_name_fmt">فائل کا نام: %1$s</string>
+    <string name="preview_file_size_fmt">فائل کا سائز: %1$d بائٹس</string>
+    <string name="preview_package_name_fmt">پیکیج کا نام: %1$s</string>
+    <string name="preview_version">ورژن: 1.0.0 (کوڈ: 1)</string>
+    <string name="preview_sdk">کم از کم SDK: 24 | ٹارگٹ SDK: 36</string>
+    <string name="preview_signature">سگنچر: v1+v2 درست (تصدیق شدہ)</string>
+    <string name="binary_preview_unavailable_fmt">بائنری / میڈیا فائل (%1$d بائٹس)۔ ٹیکسٹ ویور میں پیش نظارہ دستیاب نہیں ہے۔</string>
+
+    <!-- Settings Dialog -->
+    <string name="settings_title">ترتیبات اور ترجیحات</string>
+    <string name="select_language">زبان منتخب کریں</string>
+    <string name="select_theme">تھیم منتخب کریں</string>
+    <string name="english">English (انگریزی)</string>
+    <string name="urdu">اردو (Urdu)</string>
+    <string name="dark_theme">ڈارک موڈ</string>
+    <string name="light_theme">لائٹ موڈ</string>
+    <string name="save_apply">محفوظ کریں اور لاگو کریں</string>
+
+    <!-- Flowchart View -->
+    <string name="vertical_flow">عمودی فلو (Vertical)</string>
+    <string name="horizontal_flow">افقی ڈایاگرام (Horizontal)</string>
+    <string name="reset_zoom">زوم دوبارہ ترتیب دیں</string>
+    <string name="reset_view">منظر ری سیٹ کریں</string>
+    <string name="flowchart_title">APK اسکرین فلو چارٹ اور مشروط عمل</string>
+    <string name="process_rectangle">[PROCESS RECTANGLE / عمل]</string>
+    <string name="decision_diamond">[DECISION / فیصلہ]</string>
+    <string name="start_node">آغاز</string>
+    <string name="end_node">اختتام</string>
+    <string name="complete_label">مکمل</string>
+    <string name="start_launch_fmt">آغاز: لانچ %1$s</string>
+    <string name="os_intent_entry">سسٹم اینٹری پوائنٹ (OS Entry)</string>
+    <string name="signature_perms_question">کیا سگنچر اور پرمیشنز درست ہیں؟</string>
+    <string name="yes_proceed_launcher">ہاں: لانچر اسکرین پر جائیں</string>
+    <string name="no_security_abort">نہیں: سیکیورٹی کی وجہ سے بند کریں</string>
+    <string name="end_session_title">اختتام: سیشن مکمل یا ایگزٹ</string>
+    <string name="end_session_subtitle">تمام اعمال بحفاظت محفوظ ہو گئے</string>
+    <string name="signature_ok_short">سگنچر درست؟</string>
+    <string name="yes_upper">ہاں</string>
+    <string name="no_upper">نہیں</string>
+    <string name="arrow_desc">تیر کا نشان</string>
+    <string name="target_screen">اگلی اسکرین:</string>
+    <string name="screen_details">اسکرین کی تفصیلات</string>
+    <string name="inspect_component">تفصیل دیکھنے کیلئے ٹیپ کریں</string>
+    <string name="decision_launcher_q">کیا سیشن فعال ہے؟</string>
+    <string name="decision_launcher_yes">ہاں: ڈیش بورڈ کھولیں</string>
+    <string name="decision_launcher_no">نہیں: لاگ ان اسکرین پر بھیجیں</string>
+    <string name="decision_auth_q">کیا پاس ورڈ / OTP درست ہے؟</string>
+    <string name="decision_auth_yes">ہاں: تصدیق کامیاب (ڈیش بورڈ)</string>
+    <string name="decision_auth_no">نہیں: دوبارہ کوشش کریں</string>
+    <string name="decision_main_q">کیا صارف نے آئٹم منتخب کیا؟</string>
+    <string name="decision_main_yes">ہاں: تفصیلات اسکرین کھولیں</string>
+    <string name="decision_main_no">نہیں: فیڈ اسکرول کریں</string>
+    <string name="decision_detail_q">کیا آرڈر / کارٹ بٹن دبایا گیا؟</string>
+    <string name="decision_detail_yes">ہاں: کارٹ یا چیک آؤٹ کھولیں</string>
+    <string name="decision_detail_no">نہیں: واپس کیٹلاگ پر جائیں</string>
+    <string name="decision_checkout_q">کیا ادائیگی کا گیٹ وے منظور ہوا؟</string>
+    <string name="decision_checkout_yes">ہاں: آرڈر تصدیق (کامیابی)</string>
+    <string name="decision_checkout_no">نہیں: ادائیگی فیل (دوبارہ کوشش)</string>
+    <string name="decision_settings_q">کیا تبدیلی محفوظ ہوئی؟</string>
+    <string name="decision_settings_yes">ہاں: نئی سیٹنگ لاگو</string>
+    <string name="decision_settings_no">نہیں: ترامیم منسوخ</string>
+    <string name="component_type_fmt">جزو کی قسم: %1$s</string>
+    <string name="screen_spec_execution">اسکرین کی تفصیلات اور عمل</string>
+    <string name="description_bullet_fmt">• تفصیل: %1$s</string>
+    <string name="shape_process_rect_bullet">• شکل: فلو چارٹ پروسیس مستطیل</string>
+    <string name="next_transitions">اگلے ممکنہ رخ:</string>
+
+    <!-- APK Info View -->
+    <string name="package_name">پیکیج کا نام</string>
+    <string name="version_name">ورژن کا نام</string>
+    <string name="file_size">فائل کا سائز</string>
+    <string name="target_sdk">ٹارگٹ SDK</string>
+    <string name="min_sdk">کم از کم SDK</string>
+    <string name="api_target_fmt">API %1$d (اینڈرائیڈ 16)</string>
+    <string name="api_min_fmt">API %1$d</string>
+    <string name="signature_status">سگنچر کی حالت</string>
+    <string name="declared_permissions">شامل کردہ اجازتیں (Permissions)</string>
+    <string name="services_components">سروسز اور بیک گراؤنڈ اجزاء</string>
+
+    <!-- Plugin Manager -->
+    <string name="plugin_manager_subtitle">انسٹال شدہ ایکسٹینشن پلگ انز اور ماڈیولز کا انتظام کریں</string>
+    <string name="plugin_smali_name">Smali Debugger Pro</string>
+    <string name="plugin_smali_desc">جدید سمالی بریک پوائنٹ اور ڈیبگنگ انجن</string>
+    <string name="plugin_signer_name">APK سائنر اور v2/v3 تصدیق کار</string>
+    <string name="plugin_signer_desc">کسٹم یا ڈیفالٹ ڈیبگ کیز کے ساتھ APK سائن کریں</string>
+    <string name="plugin_dex_name">Dex ڈی کمپائلر</string>
+    <string name="plugin_dex_desc">DEX فائلوں کو جاوا سورس کوڈ میں تبدیل کریں</string>
+    <string name="plugin_renamer_name">بیچ فائل رینیمر</string>
+    <string name="plugin_renamer_desc">ریجیکس پیٹرن کے ذریعے متعدد فائلوں کے نام بدلیں</string>
+    <string name="plugin_hex_name">Hex ایڈیٹر ایکسٹینشن</string>
+    <string name="plugin_hex_desc">بائنری فائلوں کا باریک بینی سے معائنہ اور ترمیم</string>
+
+    <!-- Remote Management -->
+    <string name="remote_desc">بلٹ ان FTP سرور کے ذریعے وائی فائی پر فائلیں شیئر کریں۔</string>
+    <string name="ftp_status_running">حالت: سرور چل رہا ہے</string>
+    <string name="ftp_status_stopped">حالت: سرور بند ہے</string>
+    <string name="ftp_url_fmt">یو آر ایل: %1$s</string>
+    <string name="ftp_credentials">صارف نام: awan / پاس ورڈ: ******</string>
+    <string name="ftp_stop">FTP سرور بند کریں</string>
+    <string name="ftp_start">FTP سرور شروع کریں</string>
+
+    <!-- Color Picker -->
+    <string name="color_red_fmt">سرخ (Red): %1$d</string>
+    <string name="color_green_fmt">سبز (Green): %1$d</string>
+    <string name="color_blue_fmt">نیلا (Blue): %1$d</string>
+    <string name="copy_and_close">کاپی کریں اور بند کریں</string>
+
+    <!-- Extract APK -->
+    <string name="extract_apk_hint">APK کو /Download/AwanExtracted/ میں محفوظ کرنے کے لیے ایپ منتخب کریں</string>
+    <string name="extracted_success_fmt">%1$s کا APK کامیابی سے /Download/AwanExtracted/ میں محفوظ ہو گیا</string>
+    <string name="extract_action">ایکسٹریکٹ</string>
+
+    <!-- Terminal Simulator -->
+    <string name="terminal_welcome">اوان ٹرمنل v1.0 (bash)</string>
+    <string name="terminal_help_hint">دستیاب کمانڈز کے لیے \'help\' لکھیں۔</string>
+    <string name="terminal_cmd_placeholder">کمانڈ درج کریں...</string>
+    <string name="terminal_cmd_not_found_fmt">کمانڈ نہیں ملی: %1$s</string>
+    <string name="terminal_run">چلائیں</string>
+
+    <!-- Activity Record -->
+    <string name="activity_record_subtitle">سیشن آڈٹ اور سرگرمی کے لاگز</string>
+    <string name="log_app_launch">ایپ لانچ</string>
+    <string name="log_app_launch_detail">اوان ایڈیٹر کامیابی سے شروع ہوا</string>
+    <string name="log_file_nav">فائل نیویگیشن</string>
+    <string name="log_file_nav_detail">/storage/emulated/0 کھولا گیا</string>
+    <string name="log_dual_panel">ڈوئل پینل</string>
+    <string name="log_dual_panel_detail">اسپلٹ ویو فعال کیا گیا</string>
+    <string name="log_plugin_mgr">پلگ ان مینیجر</string>
+    <string name="log_plugin_mgr_detail">انسٹال شدہ ماڈیولز دیکھے گئے</string>
+    <string name="log_terminal">ٹرمنل</string>
+    <string name="log_terminal_detail">کمانڈ چلائی گئی: pwd</string>
+
+    <!-- Smali Instructions -->
+    <string name="smali_subtitle">ڈالوک بائٹ کوڈ ہدایات کا حوالہ</string>
+    <string name="smali_const4_desc">رجسٹر v0 میں 4-بٹ مستقل عدد لوڈ کریں</string>
+    <string name="smali_invoke_desc">آبجیکٹ ریفرنس پر ورچوئل میتھڈ کال کریں</string>
+    <string name="smali_return_desc">void میتھڈ سے واپس لوٹیں</string>
+    <string name="smali_iget_desc">انسٹینس سے آبجیکٹ فیلڈ پڑھیں</string>
+    <string name="smali_sput_desc">اسٹیٹک فیلڈ میں آبجیکٹ محفوظ کریں</string>
+    <string name="smali_ifeq_desc">اگر رجسٹر v0 اور v1 برابر ہوں تو لیبل پر جائیں</string>
+    <string name="smali_new_desc">مخصوص کلاس کا نیا انسٹینس بنائیں</string>
+
+    <!-- Text Editor -->
+    <string name="save">محفوظ کریں</string>
+    <string name="file_name_label">فائل کا نام</string>
+    <string name="editor_stats_fmt">سطریں: %1$d | حروف: %2$d</string>
+    <string name="file_saved_success">فائل کامیابی سے محفوظ ہوگئی!</string>
+    <string name="file_save_error_fmt">خرابی: %1$s</string>
+    <string name="file_read_error_fmt">// فائل پڑھنے میں خرابی: %1$s</string>
+    <string name="save_file">فائل محفوظ کریں</string>
+
+    <!-- APK Editor Screen -->
+    <string name="apk_editor_title">APK ریسورسز اور مینی فیسٹ ایڈیٹر</string>
+    <string name="apk_editor_desc">strings.xml کی قدریں تبدیل کریں، اجازتوں میں ترمیم کریں، اور سائن شدہ APK دوبارہ کمپائل کریں۔</string>
+    <string name="recompile_export_apk">تبدیل شدہ APK دوبارہ کمپائل اور ایکسپورٹ کریں</string>
+    <string name="strings_xml_editor">strings.xml ایڈیٹر</string>
+    <string name="key_label_fmt">کلید: %1$s</string>
+    <string name="manifest_perms_manager">مینی فیسٹ اجازتوں کا مینیجر</string>
+    <string name="permission_placeholder">android.permission...</string>
+    <string name="add_permission">اجازت شامل کریں</string>
+    <string name="remove">ہٹائیں</string>
+    <string name="apk_export_title">APK ایکسپورٹ اور ری کمپائل</string>
+    <string name="apk_export_message">آپ کا تبدیل شدہ APK کامیابی سے نئی اسٹرنگز کے ساتھ کمپائل اور سائن ہو چکا ہے۔ انسٹال یا شیئر کرنے کے لیے تیار ہے!</string>
+    <string name="download_apk">APK ڈاؤن لوڈ کریں</string>
+
+    <!-- Conditional Flowchart & Activity Page -->
+    <string name="activity_page_title">اعوان • سرگرمی اور مشروط فلو چارٹ</string>
+    <string name="conditional_flowchart_tab">مشروط فلو چارٹ</string>
+    <string name="activity_logs_tab">سرگرمی کے لاگز</string>
+    <string name="add_condition_step">نئی شرط شامل کریں</string>
+    <string name="add_condition_dialog_title">مشروط فلو مرحلہ شامل کریں</string>
+    <string name="activity_name_hint">سرگرمی / مرحلے کا نام</string>
+    <string name="condition_question_hint">شرط (مثلاً: کیا صارف تصدیق شدہ ہے؟)</string>
+    <string name="true_branch_hint">اگر ہاں (درست نتیجہ)</string>
+    <string name="false_branch_hint">اگر نہیں (غلط نتیجہ)</string>
+    <string name="tap_branch_to_toggle">فلو ٹیسٹ کرنے کے لیے کسی بھی ڈائمنڈ پر ہاں یا نہیں دبائیں</string>
+    <string name="active_path_true">فعال راستہ: ہاں (درست)</string>
+    <string name="active_path_false">فعال راستہ: نہیں (غلط)</string>
+    <string name="cond_step_1_title">میڈیا اور فائل راؤٹر</string>
+    <string name="cond_step_1_q">کیا فائل میڈیا فارمیٹ ہے؟</string>
+    <string name="cond_step_1_yes">میڈیا پلیئر کھولیں</string>
+    <string name="cond_step_1_no">کوڈ / ٹیکسٹ ویور کھولیں</string>
+    <string name="cond_step_2_title">آڈیو / ویڈیو پلے بیک راؤٹر</string>
+    <string name="cond_step_2_q">کیا اس میں ویڈیو ٹریک ہے؟</string>
+    <string name="cond_step_2_yes">ویڈیو پلیئر چلائیں</string>
+    <string name="cond_step_2_no">آڈیو پلیئر چلائیں</string>
+    <string name="cond_step_3_title">APK سگنچر گیٹ</string>
+    <string name="cond_step_3_q">کیا v2/v3 سگنچر درست ہے؟</string>
+    <string name="cond_step_3_yes">ایکسپورٹ اور انسٹال کی اجازت</string>
+    <string name="cond_step_3_no">روکیں اور صارف کو متنبہ کریں</string>
+    <string name="add_step_btn">فلو چارٹ میں شامل کریں</string>
+    <string name="remove_step">مرحلہ ہٹائیں</string>
+
+    <!-- Universal Media Player -->
+    <string name="media_player">میڈیا پلیئر</string>
+    <string name="pick_image">تصویر منتخب کریں</string>
+    <string name="pick_video">ویڈیو منتخب کریں</string>
+    <string name="pick_audio">آڈیو منتخب کریں</string>
+    <string name="pick_any_media">ڈیوائس سے میڈیا کھولیں</string>
+    <string name="media_hub_subtitle">تمام تصاویر، ویڈیوز اور آڈیو فارمیٹس چلائیں (PNG, JPG, GIF, WEBP, SVG, MP4, MKV, WEBM, MP3, WAV, AAC, FLAC, OGG)</string>
+    <string name="media_type_image">امیج ویور</string>
+    <string name="media_type_video">ویڈیو پلیئر</string>
+    <string name="media_type_audio">آڈیو پلیئر</string>
+    <string name="play">چلائیں</string>
+    <string name="pause">روکیں</string>
+    <string name="rewind_10">10 سیکنڈ پیچھے</string>
+    <string name="forward_10">10 سیکنڈ آگے</string>
+    <string name="loop_on">دہرائیں: آن</string>
+    <string name="loop_off">دہرائیں: آف</string>
+    <string name="mute">آواز بند</string>
+    <string name="unmute">آواز چالو</string>
+    <string name="speed_fmt">رفتار: %1$s</string>
+    <string name="zoom_hint">تصویر زوم کرنے کے لیے پنچ یا ڈریگ کریں</string>
+    <string name="no_media_selected">فائل مینیجر سے کوئی تصویر، ویڈیو یا آڈیو منتخب کریں یا نیچے دیے بٹن سے ڈیوائس سے کھولیں۔</string>
+    <string name="playback_error_fmt">چلانے میں خرابی: %1$s</string>
+    <string name="supported_formats_label">فارمیٹ: %1$s</string>
+    <string name="open_media_player">میڈیا پلیئر کھولیں</string>
+
+    <!-- New File & Folder Creation -->
+    <string name="new_file">نئی فائل</string>
+    <string name="create_file_title">نئی فائل بنائیں</string>
+    <string name="file_name_hint">فائل کا نام درج کریں (مثلاً test.txt)</string>
+    <string name="type_folder">فولڈر</string>
+    <string name="type_file">فائل</string>
+    <string name="created_folder_fmt">فولڈر بن گیا: %1$s</string>
+    <string name="created_file_fmt">فائل بن گئی: %1$s</string>
+    <string name="create_failed_fmt">%1$s نہیں بن سکا</string>
+
+    <!-- Real APK Conditional Flowchart Tab -->
+    <string name="cond_flow_banner_fmt">%1$s (%2$s)</string>
+    <string name="cond_if_fmt">اگر %1$s؟</string>
+    <string name="cond_yes_go_fmt">ہاں: %1$s پر جائیں</string>
+    <string name="cond_no_not_go_fmt">نہیں: %1$s پر نہ جائیں (%2$s پر رہیں)</string>
+    <string name="cond_no_alt_go_fmt">نہیں: %1$s پر نہ جائیں ← %2$s پر جائیں</string>
+    <string name="cond_finish_apk_fmt">%1$s مکمل کریں</string>
+    <string name="cond_detail_apk_source">APK کے اس مرحلے کی تفصیل:</string>
+
+    <!-- Batch Rename Utility -->
+    <string name="batch_rename">اجتماعی ری نیم</string>
+    <string name="batch_rename_title">فائلوں کے نام تبدیل کریں</string>
+    <string name="batch_mode_find_replace">تلاش اور تبدیلی</string>
+    <string name="batch_mode_sequential">ترتیب وار نمبر</string>
+    <string name="find_text_label">تلاش کریں (اردو / انگریزی)</string>
+    <string name="replace_text_label">تبدیل کریں (اردو / انگریزی)</string>
+    <string name="case_sensitive_label">حروف کی مطابقت</string>
+    <string name="preserve_extension_label">ایکسٹینشن محفوظ رکھیں</string>
+    <string name="base_name_label">بنیادی نام / سابقہ (اردو معاونت)</string>
+    <string name="start_number_label">شروع نمبر</string>
+    <string name="padding_digits_label">ہندسے</string>
+    <string name="position_suffix">آخر میں (نام_01)</string>
+    <string name="position_prefix">شروع میں (01_نام)</string>
+    <string name="urdu_numerals_label">اردو ہندسے (۰،۱،۲)</string>
+    <string name="preview_changes_fmt">پیش نظارہ (%1$d منتخب)</string>
+    <string name="apply_rename">سب کے نام بدلیں</string>
+    <string name="batch_rename_collision_warning">ناموں میں تکرار یا غلط حروف موجود ہیں۔ براہ کرم ترتیب درست کریں۔</string>
+    <string name="batch_renamed_success_fmt">%1$d فائلوں کے نام کامیابی سے تبدیل ہو گئے</string>
+    <string name="batch_renamed_none">کسی فائل کا نام تبدیل نہیں ہوا</string>
+    <string name="select_files">فائلیں منتخب کریں</string>
+
+    <!-- Comprehensive APK Info & Media Enhancements -->
+    <string name="inspect_apk_file">APK فائل کھولیں</string>
+    <string name="search_apk_info_hint">پرمیشنز، اجزاء یا الفاظ تلاش کریں...</string>
+    <string name="app_label">ایپ کا نام</string>
+    <string name="compile_sdk">کمپائل SDK</string>
+    <string name="install_location">انسٹالیشن لوکیشن</string>
+    <string name="apk_flags">ایپ فلیگز</string>
+    <string name="signing_scheme">سگنچر اسکیم</string>
+    <string name="sha256_fingerprint">SHA-256 ڈائجسٹ</string>
+    <string name="signer_info">سائنر سرٹیفکیٹ</string>
+    <string name="activities_section">سرگرمیاں (Activities)</string>
+    <string name="receivers_section">براڈکاسٹ ریسیورز (Receivers)</string>
+    <string name="providers_section">کنٹینٹ پرووائیڈرز (Providers)</string>
+    <string name="features_section">ہارڈویئر اور سافٹ ویئر فیچرز</string>
+    <string name="native_abis_section">نیٹو ABIs اور لائبریریز</string>
+    <string name="dex_archive_section">DEX اور آرکائیو تفصیلات</string>
+    <string name="strings_table_section">اسٹرنگ ریسورسز (Strings)</string>
+    <string name="dex_files_label">DEX فائلیں</string>
+    <string name="resources_assets_label">ریسورسز / ایسٹس</string>
+    <string name="total_entries_label">کل ZIP اندراجات</string>
+    <string name="supported_locales_label">زبانیں (Locales)</string>
+    <string name="permission_runtime">رن ٹائم</string>
+    <string name="permission_normal">نارمل</string>
+    <string name="none_declared">کوئی موجود نہیں</string>
+    <string name="retry_playback">دوبارہ چلائیں</string>
+    <string name="image_load_error">یہ تصویر لوڈ یا ڈیکوڈ نہیں ہو سکی۔</string>
+    <string name="open_full_apk_info">مکمل APK معلومات دیکھیں</string>
+
+    <!-- APK Quick Inspection Dialog -->
+    <string name="apk_field_package_name">پیکیج کا نام</string>
+    <string name="apk_field_version_code">ورژن کوڈ</string>
+    <string name="apk_field_file_size">فائل کا سائز</string>
+    <string name="apk_field_signature">سگنچر</string>
+    <string name="apk_field_protection">پروٹیکشن</string>
+    <string name="apk_field_installed">انسٹال شدہ</string>
+    <string name="apk_field_data_dir">ڈیٹا ڈائریکٹری</string>
+    <string name="apk_field_apk_path">APK پاتھ</string>
+    <string name="apk_field_uid">UID</string>
+    <string name="apk_no_protection">کوئی پروٹیکشن نہیں</string>
+    <string name="apk_not_installed">انسٹال نہیں ہے</string>
+    <string name="apk_btn_function">فنکشن</string>
+    <string name="apk_btn_view">دیکھیں</string>
+    <string name="apk_btn_install">انسٹال کریں</string>
+    <string name="apk_func_browse_archive">آرکائیو فائلیں دیکھیں</string>
+    <string name="apk_func_cond_flowchart">کنڈیشنل فلو چارٹ</string>
+    <string name="apk_func_copy_details">تفصیلات کاپی کریں</string>
+    <string name="apk_install_not_valid">یہ نمونہ فائل انسٹال ہونے والا مکمل APK پیکیج نہیں ہے۔</string>
+    <string name="apk_install_permission_needed">براہ کرم سیٹنگز سے ایپ انسٹال کرنے کی اجازت دیں اور دوبارہ انسٹال دبائیں۔</string>
+    <string name="apk_copied_to_clipboard">کلپ بورڈ پر کاپی ہو گیا</string>
+    <string name="apk_archive_entries_title">APK آرکائیو کی فائلیں</string>
+    <string name="apk_archive_empty">اس فائل میں پڑھنے کے قابل ZIP اندراجات موجود نہیں ہیں۔</string>
+</resources>

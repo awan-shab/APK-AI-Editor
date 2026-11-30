@@ -1,3 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">APK AI Editor</string>
+    <string name="app_name">Awan Editor</string>
+    <string name="flowchart">Flowchart</string>
+    <string name="apk_info">APK Info</string>
+    <string name="file_manager">File Manager</string>
+    <string name="dual_panel_on">Dual Panel: ON</string>
+    <string name="dual_panel_off">Dual Panel: OFF</string>
+    <string name="settings">Settings</string>
+    <string name="menu">Menu</string>
+
+    <!-- Drawer Items -->
+    <string name="local_storage">Local Storage</string>
+    <string name="root_directory">Root Directory ( / )</string>
+    <string name="storage_directory">Storage Directory</string>
+    <string name="sd_card">SD card</string>
+    <string name="tools">Tools</string>
+    <string name="plugin_manager">Plugin Manager</string>
+    <string name="remote_management">Remote Management</string>
+    <string name="color_picker">Screen Color Picker</string>
+    <string name="extract_apk">Extract APK</string>
+    <string name="text_editor">Text Editor</string>
+    <string name="terminal_simulator">Terminal Simulator</string>
+    <string name="activity_record">Activity Record</string>
+    <string name="smali_instructions">Smali Instructions</string>
+    <string name="grant_all_files">Grant All Files Access</string>
+
+    <!-- File Manager & Panel -->
+    <string name="folders">Folders</string>
+    <string name="files">Files</string>
+    <string name="folder_label">Folder</string>
+    <string name="bytes_size_fmt">%1$d bytes</string>
+    <string name="more_options">More</string>
+    <string name="search">Search</string>
+    <string name="search_hint">Search files...</string>
+    <string name="new_folder">New Folder</string>
+    <string name="create_folder_title">Create New Folder</string>
+    <string name="folder_name_hint">Enter folder name</string>
+    <string name="create">Create</string>
+    <string name="cancel">Cancel</string>
+    <string name="rename">Rename</string>
+    <string name="rename_file_title">Rename File / Folder</string>
+    <string name="new_name_hint">Enter new name</string>
+    <string name="copy">Copy</string>
+    <string name="move">Move</string>
+    <string name="delete">Delete</string>
+    <string name="select_all">Select All</string>
+    <string name="clear">Clear</string>
+    <string name="selected">selected</string>
+    <string name="up">Up</string>
+    <string name="home">Home</string>
+    <string name="empty_folder">Empty Folder</string>
+    <string name="open">Open</string>
+    <string name="file_info">File Info</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="close">Close</string>
+    <string name="open_flowchart">Open in Flowchart</string>
+
+    <!-- File Information -->
+    <string name="file_information">File Information</string>
+    <string name="info_name">Name</string>
+    <string name="info_path">Path</string>
+    <string name="info_type">Type</string>
+    <string name="info_size">Size</string>
+    <string name="info_last_modified">Last Modified</string>
+    <string name="info_readable">Readable</string>
+    <string name="info_writable">Writable</string>
+    <string name="directory_folder">Directory / Folder</string>
+    <string name="file_extension_fmt">File (%1$s)</string>
+    <string name="items_count_fmt">%1$d items</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+
+    <!-- File Preview -->
+    <string name="edit">Edit</string>
+    <string name="apk_package_details">APK Package Details</string>
+    <string name="preview_file_name_fmt">File Name: %1$s</string>
+    <string name="preview_file_size_fmt">File Size: %1$d bytes</string>
+    <string name="preview_package_name_fmt">Package Name: %1$s</string>
+    <string name="preview_version">Version: 1.0.0 (Code: 1)</string>
+    <string name="preview_sdk">Min SDK: 24 | Target SDK: 36</string>
+    <string name="preview_signature">Signature: v1+v2 Valid (Verified)</string>
+    <string name="binary_preview_unavailable_fmt">Binary / Media file (%1$d bytes). Preview not available in text viewer.</string>
+
+    <!-- Settings Dialog -->
+    <string name="settings_title">Settings &amp; Preferences</string>
+    <string name="select_language">Select Language</string>
+    <string name="select_theme">Select Theme</string>
+    <string name="english">English</string>
+    <string name="urdu">اردو (Urdu)</string>
+    <string name="dark_theme">Dark Mode</string>
+    <string name="light_theme">Light Mode</string>
+    <string name="save_apply">Save &amp; Apply</string>
+
+    <!-- Flowchart View -->
+    <string name="vertical_flow">Vertical Flow</string>
+    <string name="horizontal_flow">Horizontal Diagram</string>
+    <string name="reset_zoom">Reset Zoom</string>
+    <string name="reset_view">Reset View</string>
+    <string name="flowchart_title">APK Execution &amp; Screen Flowchart</string>
+    <string name="process_rectangle">[PROCESS RECTANGLE]</string>
+    <string name="decision_diamond">[DECISION DIAMOND]</string>
+    <string name="start_node">START</string>
+    <string name="end_node">END</string>
+    <string name="complete_label">Complete</string>
+    <string name="start_launch_fmt">START: Launch %1$s</string>
+    <string name="os_intent_entry">Android OS Intent Entry</string>
+    <string name="signature_perms_question">Signature &amp; Permissions Valid?</string>
+    <string name="yes_proceed_launcher">YES: Proceed to Launcher</string>
+    <string name="no_security_abort">NO: Security Check Failed (Abort)</string>
+    <string name="end_session_title">END: Session Complete / Exit</string>
+    <string name="end_session_subtitle">All states safely committed</string>
+    <string name="signature_ok_short">Signature OK?</string>
+    <string name="yes_upper">YES</string>
+    <string name="no_upper">NO</string>
+    <string name="arrow_desc">Arrow</string>
+    <string name="target_screen">Target:</string>
+    <string name="screen_details">Screen Details</string>
+    <string name="inspect_component">Click to inspect screen</string>
+    <string name="decision_launcher_q">Is Session Active?</string>
+    <string name="decision_launcher_yes">YES: Open Dashboard</string>
+    <string name="decision_launcher_no">NO: Redirect to Login</string>
+    <string name="decision_auth_q">Are Credentials Valid?</string>
+    <string name="decision_auth_yes">YES: Auth Success (Home)</string>
+    <string name="decision_auth_no">NO: Retry / Error</string>
+    <string name="decision_main_q">Item Selected by User?</string>
+    <string name="decision_main_yes">YES: Open Details Screen</string>
+    <string name="decision_main_no">NO: Keep Browsing</string>
+    <string name="decision_detail_q">Add to Cart / Buy Clicked?</string>
+    <string name="decision_detail_yes">YES: Open Checkout / Cart</string>
+    <string name="decision_detail_no">NO: Back to Catalog</string>
+    <string name="decision_checkout_q">Payment Gateway Approved?</string>
+    <string name="decision_checkout_yes">YES: Order Confirmed</string>
+    <string name="decision_checkout_no">NO: Payment Failed</string>
+    <string name="decision_settings_q">Settings Saved?</string>
+    <string name="decision_settings_yes">YES: Apply Preferences</string>
+    <string name="decision_settings_no">NO: Discard Changes</string>
+    <string name="component_type_fmt">Component Type: %1$s</string>
+    <string name="screen_spec_execution">Screen Specification &amp; Execution</string>
+    <string name="description_bullet_fmt">• Description: %1$s</string>
+    <string name="shape_process_rect_bullet">• Shape: Flowchart Process Rectangle</string>
+    <string name="next_transitions">Next Transitions:</string>
+
+    <!-- APK Info View -->
+    <string name="package_name">Package Name</string>
+    <string name="version_name">Version Name</string>
+    <string name="file_size">File Size</string>
+    <string name="target_sdk">Target SDK</string>
+    <string name="min_sdk">Minimum SDK</string>
+    <string name="api_target_fmt">API %1$d (Android 16)</string>
+    <string name="api_min_fmt">API %1$d</string>
+    <string name="signature_status">Signature Status</string>
+    <string name="declared_permissions">Declared Permissions</string>
+    <string name="services_components">Services &amp; Background Components</string>
+
+    <!-- Plugin Manager -->
+    <string name="plugin_manager_subtitle">Manage installed extension plugins &amp; modules</string>
+    <string name="plugin_smali_name">Smali Debugger Pro</string>
+    <string name="plugin_smali_desc">Advanced Smali breakpoint and debugging engine</string>
+    <string name="plugin_signer_name">APK Signer &amp; v2/v3 Verifier</string>
+    <string name="plugin_signer_desc">Sign APKs with custom or default debug keys</string>
+    <string name="plugin_dex_name">Dex Decompiler</string>
+    <string name="plugin_dex_desc">Convert DEX files to Java source code</string>
+    <string name="plugin_renamer_name">Batch File Renamer</string>
+    <string name="plugin_renamer_desc">Rename multiple files using regex patterns</string>
+    <string name="plugin_hex_name">Hex Editor Extension</string>
+    <string name="plugin_hex_desc">Low-level binary file inspection and editing</string>
+
+    <!-- Remote Management -->
+    <string name="remote_desc">Share files over Wi-Fi using built-in FTP server.</string>
+    <string name="ftp_status_running">Status: Running</string>
+    <string name="ftp_status_stopped">Status: Stopped</string>
+    <string name="ftp_url_fmt">URL: %1$s</string>
+    <string name="ftp_credentials">Username: awan / Password: ******</string>
+    <string name="ftp_stop">Stop FTP Server</string>
+    <string name="ftp_start">Start FTP Server</string>
+
+    <!-- Color Picker -->
+    <string name="color_red_fmt">Red: %1$d</string>
+    <string name="color_green_fmt">Green: %1$d</string>
+    <string name="color_blue_fmt">Blue: %1$d</string>
+    <string name="copy_and_close">Copy &amp; Close</string>
+
+    <!-- Extract APK -->
+    <string name="extract_apk_hint">Select an app to extract its APK to /Download/AwanExtracted/</string>
+    <string name="extracted_success_fmt">Extracted %1$s successfully to /Download/AwanExtracted/</string>
+    <string name="extract_action">Extract</string>
+
+    <!-- Terminal Simulator -->
+    <string name="terminal_welcome">Awan Terminal v1.0 (bash)</string>
+    <string name="terminal_help_hint">Type \'help\' for available commands.</string>
+    <string name="terminal_cmd_placeholder">Enter command...</string>
+    <string name="terminal_cmd_not_found_fmt">command not found: %1$s</string>
+    <string name="terminal_run">Run</string>
+
+    <!-- Activity Record -->
+    <string name="activity_record_subtitle">Session audit &amp; activity logs</string>
+    <string name="log_app_launch">App Launch</string>
+    <string name="log_app_launch_detail">Awan Editor started successfully</string>
+    <string name="log_file_nav">File Navigation</string>
+    <string name="log_file_nav_detail">Navigated to /storage/emulated/0</string>
+    <string name="log_dual_panel">Dual Panel</string>
+    <string name="log_dual_panel_detail">Split view enabled</string>
+    <string name="log_plugin_mgr">Plugin Manager</string>
+    <string name="log_plugin_mgr_detail">Viewed installed modules</string>
+    <string name="log_terminal">Terminal</string>
+    <string name="log_terminal_detail">Executed command: pwd</string>
+
+    <!-- Smali Instructions -->
+    <string name="smali_subtitle">Dalvik bytecode instruction reference</string>
+    <string name="smali_const4_desc">Load a 4-bit constant integer into register v0</string>
+    <string name="smali_invoke_desc">Call virtual method on object reference</string>
+    <string name="smali_return_desc">Return from void method</string>
+    <string name="smali_iget_desc">Read object field from instance</string>
+    <string name="smali_sput_desc">Store object into static field</string>
+    <string name="smali_ifeq_desc">Branch to label if register v0 equals v1</string>
+    <string name="smali_new_desc">Create new instance of specified class</string>
+
+    <!-- Text Editor -->
+    <string name="save">Save</string>
+    <string name="file_name_label">File Name</string>
+    <string name="editor_stats_fmt">Lines: %1$d | Chars: %2$d</string>
+    <string name="file_saved_success">File saved successfully</string>
+    <string name="file_save_error_fmt">Error: %1$s</string>
+    <string name="file_read_error_fmt">// Error reading file: %1$s</string>
+    <string name="save_file">Save File</string>
+
+    <!-- APK Editor Screen -->
+    <string name="apk_editor_title">APK Resources &amp; Manifest Editor</string>
+    <string name="apk_editor_desc">Modify strings.xml values, tweak AndroidManifest.xml permissions, and recompile signed APKs.</string>
+    <string name="recompile_export_apk">Recompile &amp; Export Modified APK</string>
+    <string name="strings_xml_editor">strings.xml Editor</string>
+    <string name="key_label_fmt">Key: %1$s</string>
+    <string name="manifest_perms_manager">Manifest Permissions Manager</string>
+    <string name="permission_placeholder">android.permission...</string>
+    <string name="add_permission">Add Permission</string>
+    <string name="remove">Remove</string>
+    <string name="apk_export_title">APK Export &amp; Recompile</string>
+    <string name="apk_export_message">Your modified APK has been successfully recompiled with updated strings and signed with debug keystore. Ready to install or share!</string>
+    <string name="download_apk">Download APK</string>
+
+    <!-- Conditional Flowchart & Activity Page -->
+    <string name="activity_page_title">Awan • Activity &amp; Conditional Flowchart</string>
+    <string name="conditional_flowchart_tab">Conditional Flowchart</string>
+    <string name="activity_logs_tab">Activity Logs</string>
+    <string name="add_condition_step">Add Condition</string>
+    <string name="add_condition_dialog_title">Add Conditional Flow Step</string>
+    <string name="activity_name_hint">Activity / Step Name</string>
+    <string name="condition_question_hint">Condition (e.g. Is User Verified?)</string>
+    <string name="true_branch_hint">If YES (True Outcome)</string>
+    <string name="false_branch_hint">If NO (False Outcome)</string>
+    <string name="tap_branch_to_toggle">Tap YES or NO on any diamond to trace flow</string>
+    <string name="active_path_true">Active Path: TRUE</string>
+    <string name="active_path_false">Active Path: FALSE</string>
+    <string name="cond_step_1_title">Media &amp; File Router</string>
+    <string name="cond_step_1_q">Is File a Media Format?</string>
+    <string name="cond_step_1_yes">Open Media Player</string>
+    <string name="cond_step_1_no">Open Code / Text Viewer</string>
+    <string name="cond_step_2_title">Audio / Video Player Dispatch</string>
+    <string name="cond_step_2_q">Contains Video Stream?</string>
+    <string name="cond_step_2_yes">Launch ExoPlayer Video UI</string>
+    <string name="cond_step_2_no">Launch Audio Player UI</string>
+    <string name="cond_step_3_title">APK Signature Gate</string>
+    <string name="cond_step_3_q">Signature v2/v3 Valid?</string>
+    <string name="cond_step_3_yes">Allow Export &amp; Install</string>
+    <string name="cond_step_3_no">Block &amp; Warn User</string>
+    <string name="add_step_btn">Add to Flowchart</string>
+    <string name="remove_step">Remove Step</string>
+
+    <!-- Universal Media Player -->
+    <string name="media_player">Media Player</string>
+    <string name="pick_image">Pick Image</string>
+    <string name="pick_video">Pick Video</string>
+    <string name="pick_audio">Pick Audio</string>
+    <string name="pick_any_media">Open Device Media</string>
+    <string name="media_hub_subtitle">Supports all Image, Video &amp; Audio formats (PNG, JPG, GIF, WEBP, SVG, MP4, MKV, WEBM, MP3, WAV, AAC, FLAC, OGG)</string>
+    <string name="media_type_image">Image Viewer</string>
+    <string name="media_type_video">Video Player</string>
+    <string name="media_type_audio">Audio Player</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="rewind_10">Rewind 10s</string>
+    <string name="forward_10">Forward 10s</string>
+    <string name="loop_on">Loop: ON</string>
+    <string name="loop_off">Loop: OFF</string>
+    <string name="mute">Mute</string>
+    <string name="unmute">Unmute</string>
+    <string name="speed_fmt">Speed: %1$s</string>
+    <string name="zoom_hint">Pinch or drag to zoom image</string>
+    <string name="no_media_selected">Select an image, video, or audio file from File Manager or tap below to browse your device.</string>
+    <string name="playback_error_fmt">Playback error: %1$s</string>
+    <string name="supported_formats_label">Format: %1$s</string>
+    <string name="open_media_player">Open Media Player</string>
+
+    <!-- New File & Folder Creation -->
+    <string name="new_file">New File</string>
+    <string name="create_file_title">Create New File</string>
+    <string name="file_name_hint">Enter file name (e.g. test.txt)</string>
+    <string name="type_folder">Folder</string>
+    <string name="type_file">File</string>
+    <string name="created_folder_fmt">Created folder: %1$s</string>
+    <string name="created_file_fmt">Created file: %1$s</string>
+    <string name="create_failed_fmt">Could not create %1$s</string>
+
+    <!-- Real APK Conditional Flowchart Tab -->
+    <string name="cond_flow_banner_fmt">%1$s (%2$s)</string>
+    <string name="cond_if_fmt">If %1$s?</string>
+    <string name="cond_yes_go_fmt">YES: Go to %1$s</string>
+    <string name="cond_no_not_go_fmt">NO: Do not go to %1$s (Stay on %2$s)</string>
+    <string name="cond_no_alt_go_fmt">NO: Do not go to %1$s → Go to %2$s</string>
+    <string name="cond_finish_apk_fmt">Complete %1$s</string>
+    <string name="cond_detail_apk_source">Real APK Step Details:</string>
+
+    <!-- Batch Rename Utility -->
+    <string name="batch_rename">Batch Rename</string>
+    <string name="batch_rename_title">Batch Rename Files</string>
+    <string name="batch_mode_find_replace">Find &amp; Replace</string>
+    <string name="batch_mode_sequential">Numbering</string>
+    <string name="find_text_label">Find text (English / اردو)</string>
+    <string name="replace_text_label">Replace with (English / اردو)</string>
+    <string name="case_sensitive_label">Match Case</string>
+    <string name="preserve_extension_label">Keep Extension</string>
+    <string name="base_name_label">Base Name / Prefix (Supports اردو)</string>
+    <string name="start_number_label">Start #</string>
+    <string name="padding_digits_label">Digits</string>
+    <string name="position_suffix">Suffix (Name_01)</string>
+    <string name="position_prefix">Prefix (01_Name)</string>
+    <string name="urdu_numerals_label">Urdu Digits (۰،۱،۲)</string>
+    <string name="preview_changes_fmt">Preview (%1$d selected)</string>
+    <string name="apply_rename">Rename All</string>
+    <string name="batch_rename_collision_warning">Duplicate or invalid filename detected. Please adjust rules.</string>
+    <string name="batch_renamed_success_fmt">Renamed %1$d item(s) successfully</string>
+    <string name="batch_renamed_none">No filenames changed</string>
+    <string name="select_files">Select Files</string>
+
+    <!-- Comprehensive APK Info & Media Enhancements -->
+    <string name="inspect_apk_file">Open APK File</string>
+    <string name="search_apk_info_hint">Filter permissions, components, or strings...</string>
+    <string name="app_label">App Name</string>
+    <string name="compile_sdk">Compile SDK</string>
+    <string name="install_location">Install Location</string>
+    <string name="apk_flags">App Flags</string>
+    <string name="signing_scheme">Signing Scheme</string>
+    <string name="sha256_fingerprint">SHA-256 Digest</string>
+    <string name="signer_info">Signer Certificate</string>
+    <string name="activities_section">Activities</string>
+    <string name="receivers_section">Broadcast Receivers</string>
+    <string name="providers_section">Content Providers</string>
+    <string name="features_section">Hardware &amp; Software Features</string>
+    <string name="native_abis_section">Native ABIs &amp; Libraries</string>
+    <string name="dex_archive_section">DEX &amp; Archive Breakdown</string>
+    <string name="strings_table_section">String Resources</string>
+    <string name="dex_files_label">DEX Files</string>
+    <string name="resources_assets_label">Resources / Assets</string>
+    <string name="total_entries_label">Total ZIP Entries</string>
+    <string name="supported_locales_label">Locales</string>
+    <string name="permission_runtime">Runtime</string>
+    <string name="permission_normal">Normal</string>
+    <string name="none_declared">None declared</string>
+    <string name="retry_playback">Retry Playback</string>
+    <string name="image_load_error">Unable to decode or load this image file.</string>
+    <string name="open_full_apk_info">View Full APK Info</string>
+
+    <!-- APK Quick Inspection Dialog -->
+    <string name="apk_field_package_name">Package name</string>
+    <string name="apk_field_version_code">Version code</string>
+    <string name="apk_field_file_size">File size</string>
+    <string name="apk_field_signature">Signature</string>
+    <string name="apk_field_protection">Protection</string>
+    <string name="apk_field_installed">Installed</string>
+    <string name="apk_field_data_dir">Data directory</string>
+    <string name="apk_field_apk_path">APK path</string>
+    <string name="apk_field_uid">UID</string>
+    <string name="apk_no_protection">No protection</string>
+    <string name="apk_not_installed">Not installed</string>
+    <string name="apk_btn_function">FUNCTION</string>
+    <string name="apk_btn_view">VIEW</string>
+    <string name="apk_btn_install">INSTALL</string>
+    <string name="apk_func_browse_archive">Browse Archive Entries</string>
+    <string name="apk_func_cond_flowchart">Conditional Flowchart</string>
+    <string name="apk_func_copy_details">Copy APK Details</string>
+    <string name="apk_install_not_valid">This sample file is not a signed installable APK binary.</string>
+    <string name="apk_install_permission_needed">Allow installing unknown apps in Settings, then tap INSTALL again.</string>
+    <string name="apk_copied_to_clipboard">Copied to clipboard</string>
+    <string name="apk_archive_entries_title">APK Archive Contents</string>
+    <string name="apk_archive_empty">No readable ZIP entries found in this file.</string>
 </resources>

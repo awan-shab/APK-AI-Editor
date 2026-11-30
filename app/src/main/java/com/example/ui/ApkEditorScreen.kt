@@ -12,6 +12,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import com.example.R
 import com.example.model.ApkInfo
 
 @Composable
@@ -42,14 +43,14 @@ fun ApkEditorScreen(
                         Icon(imageVector = Icons.Default.Edit, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
                         Spacer(modifier = Modifier.width(8.dp))
                         Text(
-                            text = "APK Resources & Manifest Editor",
+                            text = appString(R.string.apk_editor_title),
                             style = MaterialTheme.typography.titleMedium,
                             fontWeight = FontWeight.Bold,
                             color = MaterialTheme.colorScheme.onPrimaryContainer
                         )
                     }
                     Text(
-                        text = "Modify strings.xml values, tweak AndroidManifest.xml permissions, and recompile signed APKs.",
+                        text = appString(R.string.apk_editor_desc),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.8f)
                     )
@@ -59,7 +60,7 @@ fun ApkEditorScreen(
                     ) {
                         Icon(imageVector = Icons.Default.Build, contentDescription = null)
                         Spacer(modifier = Modifier.width(8.dp))
-                        Text(text = "Recompile & Export Modified APK")
+                        Text(text = appString(R.string.recompile_export_apk))
                     }
                 }
             }
@@ -67,7 +68,7 @@ fun ApkEditorScreen(
 
         item {
             Text(
-                text = "strings.xml Editor",
+                text = appString(R.string.strings_xml_editor),
                 style = MaterialTheme.typography.titleMedium,
                 fontWeight = FontWeight.Bold
             )
@@ -81,7 +82,7 @@ fun ApkEditorScreen(
             ) {
                 Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text(
-                        text = "Key: ${entry.key}",
+                        text = appStringFormat(R.string.key_label_fmt, entry.key),
                         style = MaterialTheme.typography.labelMedium,
                         color = MaterialTheme.colorScheme.primary
                     )
@@ -101,7 +102,7 @@ fun ApkEditorScreen(
         item {
             Spacer(modifier = Modifier.height(8.dp))
             Text(
-                text = "Manifest Permissions Manager",
+                text = appString(R.string.manifest_perms_manager),
                 style = MaterialTheme.typography.titleMedium,
                 fontWeight = FontWeight.Bold
             )
@@ -116,7 +117,7 @@ fun ApkEditorScreen(
                 OutlinedTextField(
                     value = newPermInput,
                     onValueChange = { newPermInput = it },
-                    placeholder = { Text("android.permission...") },
+                    placeholder = { Text(appString(R.string.permission_placeholder)) },
                     modifier = Modifier.weight(1f),
                     singleLine = true
                 )
@@ -128,7 +129,7 @@ fun ApkEditorScreen(
                         }
                     }
                 ) {
-                    Icon(imageVector = Icons.Default.Add, contentDescription = "Add Permission")
+                    Icon(imageVector = Icons.Default.Add, contentDescription = appString(R.string.add_permission))
                 }
             }
         }
@@ -147,7 +148,7 @@ fun ApkEditorScreen(
                 ) {
                     Text(text = perm, style = MaterialTheme.typography.bodyMedium)
                     IconButton(onClick = { onRemovePermission(perm) }) {
-                        Icon(imageVector = Icons.Default.Delete, contentDescription = "Remove", tint = MaterialTheme.colorScheme.error)
+                        Icon(imageVector = Icons.Default.Delete, contentDescription = appString(R.string.remove), tint = MaterialTheme.colorScheme.error)
                     }
                 }
             }
@@ -157,16 +158,16 @@ fun ApkEditorScreen(
     if (showExportDialog) {
         AlertDialog(
             onDismissRequest = { showExportDialog = false },
-            title = { Text("APK Export & Recompile") },
-            text = { Text("Your modified APK has been successfully recompiled with updated strings and signed with debug keystore. Ready to install or share!") },
+            title = { Text(appString(R.string.apk_export_title)) },
+            text = { Text(appString(R.string.apk_export_message)) },
             confirmButton = {
                 TextButton(onClick = { showExportDialog = false }) {
-                    Text("Download APK")
+                    Text(appString(R.string.download_apk))
                 }
             },
             dismissButton = {
                 TextButton(onClick = { showExportDialog = false }) {
-                    Text("Close")
+                    Text(appString(R.string.close))
                 }
             }
         )

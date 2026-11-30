@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "APK AI Editor"
+rootProject.name = "Awan Editor"
 
 include(":app")

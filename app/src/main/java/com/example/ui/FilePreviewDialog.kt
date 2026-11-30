@@ -10,25 +10,58 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import com.example.R
 import java.io.File
+import java.util.Locale
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun FilePreviewDialog(
     file: File,
     onDismiss: () -> Unit,
-    onSaveText: (String) -> Unit
+    onSaveText: (String) -> Unit,
+    onOpenInFlowchart: ((File) -> Unit)? = null,
+    onOpenInConditionalFlowchart: ((File) -> Unit)? = null,
+    onOpenInApkInfo: ((File) -> Unit)? = null
 ) {
-    val isText = file.extension.lowercase() in listOf("txt", "xml", "java", "json", "smali", "kt", "html", "properties", "gradle")
-    var textContent by remember { mutableStateOf(if (isText && file.exists()) file.readText() else "") }
-    var isEditing by remember { mutableStateOf(false) }
+    val ext = file.extension.lowercase(Locale.US)
+    val mediaKind = detectMediaKind(ext)
+    val isMedia = mediaKind != MediaKind.OTHER
+
+    // Always launch the full dedicated MediaPlayerDialog for pictures, videos, and audio
+    if (isMedia) {
+        MediaPlayerDialog(
+            initialFile = file,
+            onDismiss = onDismiss
+        )
+        return
+    }
+
+    // Launch screenshot-style APK summary & actions dialog when clicking an .apk file
+    if (ext == "apk") {
+        ApkFileActionDialog(
+            file = file,
+            onDismiss = onDismiss,
+            onOpenInFlowchart = onOpenInFlowchart,
+            onOpenInConditionalFlowchart = onOpenInConditionalFlowchart,
+            onOpenInApkInfo = onOpenInApkInfo
+        )
+        return
+    }
+
+    val isText = ext in listOf("txt", "xml", "java", "json", "smali", "kt", "html", "properties", "gradle")
+    var textContent by remember(file) { mutableStateOf(if (isText && file.exists()) file.readText() else "") }
+    var isEditing by remember(file) { mutableStateOf(false) }
 
     AlertDialog(
         onDismissRequest = onDismiss,
-        modifier = Modifier.fillMaxWidth(0.95f).fillMaxHeight(0.85f),
+        modifier = Modifier
+            .fillMaxWidth(0.95f)
+            .fillMaxHeight(0.85f),
         shape = RoundedCornerShape(16.dp),
         containerColor = MaterialTheme.colorScheme.surface,
         title = {
@@ -36,7 +69,7 @@ fun FilePreviewDialog(
                 Icon(
                     imageVector = when {
                         file.isDirectory -> Icons.Default.Folder
-                        file.extension.lowercase() in listOf("apk", "zip") -> Icons.Default.Archive
+                        ext in listOf("apk", "zip") -> Icons.Default.Archive
                         isText -> Icons.Default.Description
                         else -> Icons.Default.InsertDriveFile
                     },
@@ -52,7 +85,10 @@ fun FilePreviewDialog(
                 )
                 if (isText) {
                     IconButton(onClick = { isEditing = !isEditing }) {
-                        Icon(imageVector = if (isEditing) Icons.Default.Check else Icons.Default.Edit, contentDescription = "Edit")
+                        Icon(
+                            imageVector = if (isEditing) Icons.Default.Check else Icons.Default.Edit,
+                            contentDescription = appString(R.string.edit)
+                        )
                     }
                 }
             }
@@ -65,24 +101,14 @@ fun FilePreviewDialog(
                     .padding(8.dp),
                 verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
-                if (file.extension.lowercase() == "apk") {
-                    Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)) {
-                        Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                            Text("APK Package Details", fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
-                            Text("File Name: ${file.name}")
-                            Text("File Size: ${file.length()} bytes")
-                            Text("Package Name: com.example.${file.name.substringBefore(".").lowercase()}")
-                            Text("Version: 1.0.0 (Code: 1)")
-                            Text("Min SDK: 24 | Target SDK: 36")
-                            Text("Signature: v1+v2 Valid (MT Manager Verified)")
-                        }
-                    }
-                } else if (isText) {
+                if (isText) {
                     if (isEditing) {
                         OutlinedTextField(
                             value = textContent,
                             onValueChange = { textContent = it },
-                            modifier = Modifier.fillMaxWidth().height(350.dp),
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .height(350.dp),
                             textStyle = LocalTextStyle.current.copy(fontFamily = FontFamily.Monospace)
                         )
                     } else {
@@ -96,8 +122,13 @@ fun FilePreviewDialog(
                         }
                     }
                 } else {
-                    Box(modifier = Modifier.fillMaxWidth().padding(32.dp), contentAlignment = Alignment.Center) {
-                        Text(text = "Binary / Media file (${file.length()} bytes). Preview not available in text viewer.")
+                    Box(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(32.dp),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        Text(text = appStringFormat(R.string.binary_preview_unavailable_fmt, file.length()))
                     }
                 }
             }
@@ -109,15 +140,14 @@ fun FilePreviewDialog(
                         file.writeText(textContent)
                         onSaveText(textContent)
                         isEditing = false
-                    } catch (e: Exception) {
-                        // error
+                    } catch (_: Exception) {
                     }
                 }) {
-                    Text("Save Changes")
+                    Text(appString(R.string.save_changes))
                 }
             } else {
                 Button(onClick = onDismiss) {
-                    Text("Close")
+                    Text(appString(R.string.close))
                 }
             }
         }
